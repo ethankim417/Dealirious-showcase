@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" role="img" aria-labelledby="title">
+  <title id="title">Dealirious daily data pipeline</title>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7z" fill="#7c96aa"/></marker>
+  </defs>
+  <rect width="840" height="184" rx="8" fill="#11191f"/>
+  <text x="28" y="36" fill="#9cdddf" font-family="system-ui, sans-serif" font-weight="700" font-size="15">DAILY DATA PIPELINE / GITHUB ACTIONS</text>
+  <g fill="none" stroke="#7c96aa" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M211 109h15"/>
+    <path d="M411 109h15"/>
+    <path d="M611 109h15"/>
+  </g>
+  <g fill="#1b2832" stroke="#456176" stroke-width="1">
+    <rect x="28" y="68" width="183" height="82" rx="6"/>
+    <rect x="228" y="68" width="183" height="82" rx="6"/>
+    <rect x="428" y="68" width="183" height="82" rx="6"/>
+    <rect x="628" y="68" width="183" height="82" rx="6" fill="#173840" stroke="#438690"/>
+  </g>
+  <g fill="#f1f5f7" font-family="system-ui, sans-serif" font-size="16" font-weight="650">
+    <text x="43" y="97">1. Collect</text>
+    <text x="243" y="97">2. Verify</text>
+    <text x="443" y="97">3. Publish</text>
+    <text x="643" y="97">4. Deploy</text>
+  </g>
+  <g fill="#bacbd7" font-family="system-ui, sans-serif" font-size="12.5">
+    <text x="43" y="120">Official storefront feeds</text>
+    <text x="243" y="120">Region, price integrity,</text>
+    <text x="243" y="137">and history consistency</text>
+    <text x="443" y="120">Deals snapshot and</text>
+    <text x="443" y="137">price-history archive</text>
+    <text x="643" y="120">Vercel serves the</text>
+    <text x="643" y="137">updated dashboard</text>
+  </g>
+</svg>
